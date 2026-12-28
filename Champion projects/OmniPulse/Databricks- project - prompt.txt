@@ -1,0 +1,17 @@
+Je suis data engineer avec un niveau très avancé. 
+Je souhaite prouver ma capacité à utiliser la plateforme Databricks, en construisant de bout en bout un vrai projet data sur Databricks.
+
+Tu es un expert Databricks champion; dans un premier temps je veux que tu me fasse un listing très complet et exhaustif de tous les produits et services
+proposés par Databricks, et ensuite me proposer une idée de projet data avancé (data engineering, analytic engineer,...) en fil rouge, que je pourrai implémenter
+et qui couvre l'ensemble des fonctionnalités et services proposés par Databricks comme Lakeflow connect, SDP, Workflow Jobs, Genie dashboard, Genie Code, Auto loader, 
+streaming table, materialized view, auto CDC, Delta table, unity catalog, cost management, finOps data, audit, metric view, PII data handling, DAB...
+
+Structure moi le projet étape par étape, et pour chaque fonctionnalités ou service, rédige moi descriptif bien détaille de ce qu'il y a faire et il faut qu'il y ait 
+un fil rouge pour connecter tout ça, afin d'aboutir à un projet complet comme si c'était un vrai projet d'entreprise.
+
+Pour ce projet il me faudrait un ou plusieurs datasets publics et riches que je pourrai utiliser comme source de données pour mon projet.
+Rédige moi un plan très concret et détaillé de ce qu'il faut implémenter, des ressources (noms de tables, schémas, jobs, bundle databricks.yml,...)
+et écrit moi un squelette de README pour mon repo.
+
+
+Sois le plus détaillé possible car je compte sur ce projet pour prouver mes compétences dans la constuction d'une data plaform sur Databricks.
